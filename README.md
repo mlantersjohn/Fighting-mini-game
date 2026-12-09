@@ -11,6 +11,34 @@
 
 ---
 
+## 在线试玩
+
+直接打开：**https://mini-fighter-jgi5w6ohzol.qoder.zone/**
+
+无需安装，浏览器即可游玩，支持单人对战（AI）与本地双人对战。
+
+### 界面预览
+
+| 开始界面 | 操作说明 |
+|---|---|
+| ![开始界面](docs/images/menu.png) | ![操作说明](docs/images/options.png) |
+
+| 对战画面 | 暂停菜单 |
+|---|---|
+| ![对战画面](docs/images/battle.png) | ![暂停菜单](docs/images/pause.png) |
+
+![K.O. 结算](docs/images/result.png)
+
+### 对局演示
+
+以下为单人对战的完整一局（含 K.O. 结算），由自动化脚本实际操作：
+
+![对局演示](docs/media/gameplay.gif)
+
+[观看完整视频（MP4，1280×720）](docs/media/gameplay.mp4)
+
+---
+
 ## 1. 环境要求
 
 | 项目 | 要求 |
