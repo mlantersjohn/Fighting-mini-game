@@ -15,7 +15,7 @@
 
 直接打开：**https://mini-fighter-jgi5w6ohzol.qoder.zone/**
 
-无需安装，浏览器即可游玩，支持单人对战（AI）与本地双人对战。
+无需安装，浏览器即可游玩，支持单人对战与本地双人对战。
 
 ### 界面预览
 
@@ -31,11 +31,9 @@
 
 ### 对局演示
 
-以下为单人对战的完整一局（含 K.O. 结算），由自动化脚本实际操作：
-
 ![对局演示](docs/media/gameplay.gif)
 
-[观看完整视频（MP4，1280×720）](docs/media/gameplay.mp4)
+[观看完整视频](docs/media/gameplay.mp4)
 
 ---
 
@@ -369,3 +367,11 @@ npm run dev -- --port 5174
 **如何确认判定与表现是否对齐**
 
 按 `B` 打开判定框，结合脚底蓝色十字检查 pivot 是否与逻辑原点重合。以判定框为准调整 `HitDef.box`，不要通过移动精灵修正判定。
+
+---
+
+## 另一款游戏演示
+
+![另一款游戏演示](docs/media/demo-3d.gif)
+
+[观看完整视频](docs/media/demo-3d.mp4)
