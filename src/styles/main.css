@@ -1,0 +1,60 @@
+:root {
+  --site-bg: #0b0e14;
+  --site-fg: #e6edf3;
+  --site-accent: #ff4b2b;
+  --site-on-accent: #170a05;
+  --site-surface: #1f2937;
+  --site-muted: #9aa4b2;
+  --site-border: #374151;
+  --site-font: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --site-radius: 6px;
+  --site-space: 1;
+  --site-type: 1;
+  --site-motion: 1;
+  color-scheme: dark;
+  font-family: var(--site-font);
+  background: var(--site-bg);
+  color: var(--site-fg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background:
+    radial-gradient(circle at 50% 0%, #1b2233 0%, var(--site-bg) 60%);
+}
+
+button {
+  font: inherit;
+  color: var(--site-fg);
+  background: var(--site-surface);
+  border: 1px solid var(--site-border);
+  border-radius: var(--site-radius);
+  padding: calc(6px * var(--site-space)) calc(12px * var(--site-space));
+  cursor: pointer;
+  transition:
+    background calc(120ms * var(--site-motion)) ease,
+    border-color calc(120ms * var(--site-motion)) ease;
+}
+
+button:hover {
+  background: #273449;
+  border-color: #4b5563;
+}
+
+button:active {
+  background: #152033;
+}

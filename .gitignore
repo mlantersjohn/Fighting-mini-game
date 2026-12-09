@@ -1,0 +1,9 @@
+node_modules
+dist
+*.local
+.DS_Store
+coverage
+
+# 原始动画帧不上传，公众仓库只保留打包后的图集
+/sources/animations/
+/sources/normal/
